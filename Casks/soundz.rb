@@ -23,6 +23,10 @@ cask "soundz" do
 
   binary "soundz"
 
-  # No zap stanza required
+  postflight do
+    system_command "/usr/bin/xattr",
+      args: ["-d", "com.apple.quarantine", "#{staged_path}/soundz"],
+      must_succeed: false
+  end
 
 end
