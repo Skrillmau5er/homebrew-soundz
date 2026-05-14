@@ -4,11 +4,11 @@ cask "soundz" do
 
   on_macos do
     on_intel do
-      sha256 "55636a8bf69bd58e369ea44906f70e7a3b80f707013e0517a635cd76fb36f105"
+      sha256 "358e12b770cd086cf354e6c6005a169d6e1c95559863324e195e781a46461e4a"
       url "https://github.com/Skrillmau5er/soundz/releases/download/v#{version}/soundz_Darwin_x86_64.tar.gz"
     end
     on_arm do
-      sha256 "dedd46c0b0eb8f3966a3956372dad6b2d42cda0c714870f9e04ebe4cdbca034d"
+      sha256 "e004214c267a16b95f34532eae8a9062fc0e7646bf2cf8824cc62350d01b1601"
       url "https://github.com/Skrillmau5er/soundz/releases/download/v#{version}/soundz_Darwin_arm64.tar.gz"
     end
   end
@@ -28,5 +28,7 @@ cask "soundz" do
       args: ["-d", "com.apple.quarantine", "#{staged_path}/soundz"],
       must_succeed: false
   end
+
+  # No zap stanza required
 
 end
